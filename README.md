@@ -61,6 +61,8 @@ Inside the StackGP folder there is a demo notebook currently under development t
 StackGP/SegmentationGPModelDemo.ipynb
 ```
 
+For more info on this ongoing project please read the paper.md file in the paper folder.
+
 **Disclaimer of Limitations:
 
 This example notebook demonstrates a functional end-to-end workflow for using StackGP with the existing SEE segmentors. However, the implementation is still under development as such has not been fully validated. As such, the results should be interpreted with caution and should not be considered reliable without further testing and verification.
